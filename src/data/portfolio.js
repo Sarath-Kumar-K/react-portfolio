@@ -15,16 +15,28 @@ export const portfolioData = {
       id: "exp-1",
       company: "Vembu Technologies Pvt. Ltd",
       location: "Chennai, Tamil Nadu",
-      role: "Software Engineer Trainee",
-      date: "Oct 2024 - present",
-      description: "A technology company specializing in cloud solutions and disaster recovery services.",
+      role: "Software Engineer",
+      date: "Jul 2025 - Present",
+      description: "Owned end-to-end development and integrated scalable features for the customer portal.",
       bullets: [
-        "Managed the web application portal that handles SSO authentication, licensing workflows, customer accounts, and integrations for all Vembu products.",
+        "Owned end-to-end development for the customer portal using Java, Spring Boot, and REST from design to deployment.",
+        "Optimized SQL queries and backend logic, reducing dashboard load time by 30% and improving system responsiveness.",
+        "Led Zoho CRM integration for automated customer creation and sales tracking, cutting manual handoff effort by 25%.",
+        "Improved customer-facing UI workflows using Handlebars, jQuery, HTML, and CSS raising user satisfaction by 15%.",
+        "Coordinated cross-functionally with Product, QA, Sales, and Support to ship reliable, maintainable features."
+      ]
+    },
+    {
+      id: "exp-2",
+      company: "Vembu Technologies Pvt. Ltd",
+      location: "Chennai, Tamil Nadu",
+      role: "Software Engineer Trainee",
+      date: "Oct 2024 - Jun 2025",
+      description: "Onboarded and contributed to development and debugging of a live multi-tenant SaaS platform.",
+      bullets: [
+        "Onboarded into a live multi-tenant SaaS platform from Day 1 learned production codebase handling SSO authentication, licensing workflows, customer accounts, and partner integrations.",
         "Built and enhanced backend APIs and workflows using Java, MySQL, and REST principles.",
-        "Integrated third-party systems like Zoho CRM for automated customer creation and sales tracking.",
-        "Debugged critical full-stack issues across the frontend, backend, and database layers.",
-        "Optimized SQL queries and backend logic, improving dashboard load time and system responsiveness.",
-        "Improved UI flows and customer portal experience using Handlebars, jQuery, HTML, CSS."
+        "Debugged critical full-stack issues across frontend, backend, and database layers developing systematic debugging skills on a real production system."
       ]
     }
   ],
